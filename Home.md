@@ -20,23 +20,23 @@ In the IDE, select "menubar -> Sketch -> Import Library -> Bounce"  to import th
 Methods
 ====================
 
-# Bounce()
+## Bounce()
 
 Instantiates a Bounce object.
 
-# int update()
+## int update()
 
 Because Bounce does not use interrupts, you have to "update" the object before reading its value and it has to be done as often as possible ( that means to include it in your loop() ). The update() method updates the object and returns true (1) if the pin state changed. False (0) if not.
 
-# void interval(unsigned long interval) 
+## void interval(unsigned long interval) 
 
 Sets the debounce time in milliseconds.
 
-# void attach(int interval) 
+## void attach(int interval) 
 
 Sets the pin and matches the internal state to that of the pin.
 
-# int read()
+## int read()
 Reads the updated pin state.
 
 
