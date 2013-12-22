@@ -9,7 +9,7 @@ Download, install and import
 
 Put the Bounce folder in your Arduino or Wiring "libraries".  To identify this location open "menubar-> File -> Preferences". 
 
-In the IDE, select "menubar -> Sketch -> Import Library -> Bounce"  to import the library to your sketch. An "#include Bounce.h" line will appear  at the top of your Sketch.
+Select "menubar -> Sketch -> Import Library -> Bounce"  to import the library to your sketch. An "#include Bounce.h" line will appear  at the top of your Sketch.
 
 Methods
 ====================
