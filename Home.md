@@ -1,17 +1,17 @@
-Bounce
+BOUNCE
 =====================
 
 Bounce is a debouncing (http://en.wikipedia.org/wiki/Debounce#Contact_bounce) library forfor Arduino (http://arduino.cc) or Wiring (http://wiring.org.co) by Thomas Ouellet Fredericks with contributions from: Eric Lowry, Jim Schimpf and Tom Harkaway.
 
 
-Download, install and import
+INSTALL AND IMPORT
 ====================
 
 Put the Bounce folder in your Arduino or Wiring "libraries".  To identify this location open "menubar-> File -> Preferences". 
 
 Select "menubar -> Sketch -> Import Library -> Bounce"  to import the library to your sketch. An "#include Bounce.h" line will appear  at the top of your Sketch.
 
-Methods
+METHODS
 ====================
 
 ## Bounce()
@@ -32,5 +32,20 @@ Because Bounce does not use interrupts, you have to "update" the object before r
 
 ## int read()
 Reads the updated pin state.
+
+DEBOUNCE METHOD
+====================
+
+## Stable interval
+
+By default, the Bounce library uses a stable interval to process the debouncing. This is simpler to understand and can cancel unwanted noise.
+
+![](https://raw.github.com/thomasfredericks/Bounce-Arduino-Wiring/master/BouncySwitch_stable.png)
+
+## Lock-out interval
+
+By uncommenting the line "#define BOUNCE_LOCK-OUT" in "Bounce.h" you can activate the alternative debouncing method. This method is a lot more responsive, but does not cancel noise.
+
+![](https://raw.github.com/thomasfredericks/Bounce-Arduino-Wiring/master/BouncySwitch_lockout.png)
 
 
