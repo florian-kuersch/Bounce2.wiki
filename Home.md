@@ -1,13 +1,7 @@
-Bounce Library For Arduino
+Bounce
 =====================
 
-Debouncing library for Arduino or Wiring by Thomas Ouellet Fredericks with contributions from: Eric Lowry, 
-Jim Schimpf and Tom Harkaway
-
-Description
-====================
-
-Bounce is a library for Arduino (http://arduino.cc) or Wiring http://(wiring.org.co). It debounces digital inputs (http://en.wikipedia.org/wiki/Debounce#Contact_bounce).
+Bounce is a debouncing (http://en.wikipedia.org/wiki/Debounce#Contact_bounce) library forfor Arduino (http://arduino.cc) or Wiring http://(wiring.org.co) by Thomas Ouellet Fredericks with contributions from: Eric Lowry, Jim Schimpf and Tom Harkaway.
 
 
 Download, install and import
