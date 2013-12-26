@@ -1,7 +1,7 @@
 BOUNCE
 =====================
 
-Bounce is a debouncing (http://en.wikipedia.org/wiki/Debounce#Contact_bounce) library forfor Arduino (http://arduino.cc) or Wiring (http://wiring.org.co) by Thomas Ouellet Fredericks with contributions from: Eric Lowry, Jim Schimpf and Tom Harkaway.
+Bounce is a debouncing (http://en.wikipedia.org/wiki/Debounce#Contact_bounce) library for Arduino (http://arduino.cc) or Wiring (http://wiring.org.co) by Thomas Ouellet Fredericks with contributions from: Eric Lowry, Jim Schimpf and Tom Harkaway.
 
 
 INSTALL AND IMPORT
