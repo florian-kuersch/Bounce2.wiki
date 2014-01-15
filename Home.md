@@ -22,7 +22,7 @@ Instantiates a Bounce object.
 
 Sets the debounce time in milliseconds.
 
-## void attach(int interval) 
+## void attach(int pin) 
 
 Sets the pin and matches the internal state to that of the pin. Only attach the pin once you have done setting the pin up (for example setting an internal pull-up).
 
