@@ -9,7 +9,7 @@ INSTALL AND IMPORT
 
 Put the "Bounce 2" folder in your Arduino or Wiring "libraries".  To identify this location open "menubar-> File -> Preferences". 
 
-Select "menubar -> Sketch -> Import Library -> Bounce"  to import the library to your sketch. An "#include Bounce.h" line will appear  at the top of your Sketch.
+Select "menubar -> Sketch -> Import Library -> Bounce2"  to import the library to your sketch. An "#include Bounce2.h" line will appear  at the top of your Sketch.
 
 METHODS
 ====================
